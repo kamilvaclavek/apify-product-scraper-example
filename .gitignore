@@ -1,5 +1,5 @@
 node_modules
 storage
-
-# Added by Apify CLI
 .venv
+storage
+dataset.json
